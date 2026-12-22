@@ -20,7 +20,7 @@ import {
 } from 'lucide-react';
 
 export const WHATSAPP_URL =
-  'https://wa.me/919580376622?text=Hi%20Arjun,%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project.';
+  'https://wa.me/919580367662?text=Hi%20Arjun,%20I%20saw%20your%20portfolio%20and%20want%20to%20discuss%20a%20project.';
 
 export const NAV_LINKS = [
   { label: 'About', href: '#about' },
@@ -193,8 +193,8 @@ export const INTERESTS = [
 
 export const CONTACT = {
   email: 'Arjunk840095@gmail.com',
-  phoneDisplay: '+91 95803 76622',
-  phoneHref: 'tel:+919580376622',
+  phoneDisplay: '+91 95803 67662',
+  phoneHref: 'tel:+919580367662',
   whatsapp: WHATSAPP_URL,
   github: 'https://github.com/arjunkumar20-kd/',
   githubLabel: 'github.com/arjunkumar20-kd/',
