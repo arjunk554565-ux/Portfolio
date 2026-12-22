@@ -2,8 +2,9 @@ import { useState } from 'react';
 import { MapPin } from 'lucide-react';
 
 /**
- * Hero profile frame. It uses the real photo at /arjun.jpg.
- * If that file is missing, a typographic "AK." placeholder is shown instead.
+ * Hero profile frame. It uses the real photo at public/arjun.jpg, served
+ * under the Vite base path. If that file is missing, a typographic "AK."
+ * placeholder is shown instead.
  */
 export function PhotoFrame() {
   const [failed, setFailed] = useState(false);
@@ -24,7 +25,7 @@ export function PhotoFrame() {
         <div className="relative h-full w-full overflow-hidden rounded-[2.6rem] border border-white/10 bg-charcoal shadow-[0_38px_90px_-30px_rgba(0,0,0,0.95)]">
           {!failed ? (
             <img
-              src="/arjun.jpg"
+              src={`${import.meta.env.BASE_URL}arjun.jpg`}
               alt="Arjun Kumar, creative frontend developer and freelance designer"
               width={880}
               height={1100}
